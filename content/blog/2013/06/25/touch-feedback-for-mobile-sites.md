@@ -132,7 +132,6 @@ In an ideal world this wouldn't show the style is the gesture is a scroll, but a
 ### iOS
 
 <iframe width="640" height="480" src="//www.youtube.com/embed/KjHYISz8uF8" frameborder="0" allowfullscreen></iframe>
-</div>
 
 # FastClick
 
@@ -147,7 +146,6 @@ FastClick doesn’t really help with the drawing but it does speed up the click 
 ### iOS
 
 <iframe width="640" height="480" src="//www.youtube.com/embed/1J-tZ62v_Bw" frameborder="0" allowfullscreen></iframe>
-</div>
 
 # Conclusion
 
