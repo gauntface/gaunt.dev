@@ -15,3 +15,4 @@ jobs:
     with:
       deploy: true
       s3_bucket_name: www.gaunt.dev
+      cloudfront_distribution_id: E2BXRIF6JV5LN1
